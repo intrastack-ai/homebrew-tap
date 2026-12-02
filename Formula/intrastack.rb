@@ -1,25 +1,25 @@
 class Intrastack < Formula
   desc "Deploy internal apps to Intrastack"
   homepage "https://intrastack.ai"
-  version "0.1.46"
+  version "0.1.47"
   on_macos do
     on_arm do
-      url "https://intrastack.ai/api/cli/releases/0.1.46/download?target=darwin-arm64"
-      sha256 "293dd33c3e0d34e4c2c75823556353c327002cf87716de443243f57c55262842"
+      url "https://intrastack.ai/api/cli/releases/0.1.47/download?target=darwin-arm64"
+      sha256 "164a75ae04bfcd32f0b4bbcfbcd7d888a0aadc3da739fe140e780b0bc3efd1fa"
     end
     on_intel do
-      url "https://intrastack.ai/api/cli/releases/0.1.46/download?target=darwin-x64"
-      sha256 "03d86a94ae97f87613cacd5301ccd2c42b9b695924a833025be06d8e18075725"
+      url "https://intrastack.ai/api/cli/releases/0.1.47/download?target=darwin-x64"
+      sha256 "8e71a72aa4743c5805dcbc80725851dad3e09fbb9456a05915b3b914e62f7a9b"
     end
   end
   on_linux do
     on_arm do
-      url "https://intrastack.ai/api/cli/releases/0.1.46/download?target=linux-arm64"
-      sha256 "6206f02ba2f62cfc14310d67a4c32e59c8cb36596356c36956978bc866442f58"
+      url "https://intrastack.ai/api/cli/releases/0.1.47/download?target=linux-arm64"
+      sha256 "ae3456bb2f283047a330c223aeab045ee3fc0c4c6507d0fb089d753792bfc067"
     end
     on_intel do
-      url "https://intrastack.ai/api/cli/releases/0.1.46/download?target=linux-x64"
-      sha256 "24927c6dc91f05c77b07d018bee191a0c1f91df4a39e2a9c9fccbc7d4714561c"
+      url "https://intrastack.ai/api/cli/releases/0.1.47/download?target=linux-x64"
+      sha256 "4e4becb5b16c712aa3d42cca4352916c111da140f99ea6a3cf84bfee799f876d"
     end
   end
 
